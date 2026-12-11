@@ -35,6 +35,3 @@ Required components:
 * Install GamepadBT app on N-Gage and search for your HC06 Bluetooth module and enter the passcode for pairing (default is 0000 or 1234)  
 * Now the N-Gage should work seamlessly as a wireless gamepad.  
 
-
-If you like my work, you can buy me a cup of coffee:)  
-BTC address: bc1qzn9tzpkk9fryh5srhgxhghxy2d7ql9usz23p9e
